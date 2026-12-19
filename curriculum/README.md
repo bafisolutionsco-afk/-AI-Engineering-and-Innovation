@@ -1,20 +1,27 @@
 # Curriculum & Weekly Learning Packs
 
-The 18-week cycle develops technical engineering, research, and product skills in parallel.
+The 18-week program develops technical engineering, research, and product skills in parallel.
 
-## Weekly pack checklist
+## Main roadmap
 
-- [ ] Measurable learning outcomes
-- [ ] Session-by-session plan
-- [ ] Self-contained Persian teaching notes with English terminology
-- [ ] Exact authoritative reading sections
-- [ ] Guided exercises and solution guidance
-- [ ] A build artifact committed to the repository
-- [ ] One research/scouting activity
-- [ ] One product or market experiment
-- [ ] Short assessment and rubric
-- [ ] Glossary additions
-- [ ] Review of prior knowledge and spaced retrieval
+- [نقشه جامع ۱۸ هفته‌ای](roadmap-18-weeks.md) — اهداف، سه ستون موازی، برنامه هفتگی، خروجی‌ها، معیارهای عبور و استاندارد تحویل.
+
+## Weekly learning packs
+
+- [هفته اول](week-01.md) — مبانی AI و نقشه فناوری، داده و مدل، شروع Python، پژوهش کاربردی و شناسایی فرصت محصول.
+
+هر بسته هفتگی باید شامل موارد زیر باشد:
+
+- [ ] اهداف یادگیری قابل سنجش
+- [ ] برنامه جلسه‌به‌جلسه (شنبه تا چهارشنبه)
+- [ ] درس‌نامه مستقل فارسی با اصطلاحات انگلیسی
+- [ ] منابع معتبر و رایگان با فصل/بخش دقیق
+- [ ] تمرین مرحله‌ای و راهنمای حل
+- [ ] خروجی فنی قابل ثبت در مخزن
+- [ ] فعالیت پژوهش و رصد فناوری
+- [ ] فعالیت کشف مسئله و اعتبارسنجی محصول
+- [ ] آزمون کوتاه، Rubric و واژه‌نامه
+- [ ] مرور بازیابی و فاصله‌دار
 
 ## Weekly review
 
@@ -25,4 +32,4 @@ At the end of each week, record:
 4. What failed, and what was learned?
 5. What should be revisited next week?
 
-See `../templates/weekly-review.md`.
+See [weekly review template](../templates/weekly-review.md).

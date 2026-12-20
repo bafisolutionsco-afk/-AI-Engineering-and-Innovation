@@ -6,6 +6,10 @@ The 18-week program develops technical engineering, research, and product skills
 
 - [نقشه جامع ۱۸ هفته‌ای](roadmap-18-weeks.md) — اهداف، سه ستون موازی، برنامه هفتگی، خروجی‌ها، معیارهای عبور و استاندارد تحویل.
 
+## Language development
+
+- [مسیر تقویت زبان انگلیسی تا C1](english-c1-track.md) — شروع ۲ ژانویه ۲۰۲۷؛ تمرین صبحگاهی ۳۰ تا ۶۰ دقیقه در بازه ۰۷:۰۰ تا ۰۸:۰۰، با تمرکز بر Listening و Speaking.
+
 ## Weekly learning packs
 
 - [هفته اول](week-01.md) — مبانی AI و نقشه فناوری، داده و مدل، شروع Python، پژوهش کاربردی و شناسایی فرصت محصول.

@@ -2,6 +2,10 @@
 
 A living reference handbook. Each entry should be technically accurate, practical and reusable—not merely a collection of definitions.
 
+## Strategy and direction
+
+- [AI Learning Strategy & Decisions](ai-learning-strategy-and-decisions.md) — سند مرجع تصمیم‌های راهبردی و منطق انتخاب مسیر یادگیری.
+
 ## Topic index
 
 - [ ] AI system map and terminology

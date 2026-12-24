@@ -64,6 +64,10 @@ For each important technique, document:
 
 Prefer transferable concepts and open standards over dependence on one vendor. Use reputable international references, written documentation and reproducible experiments. Keep local/offline alternatives where practical.
 
+## Strategy & decision record
+
+- [AI Learning Strategy & Decisions](handbook/ai-learning-strategy-and-decisions.md) — چرایی مسیر، هویت تخصصی هدف، چهار لایه دانش، انتخاب بازار، افق ۳۰/۶۰/۹۰ روز و اصول بازبینی تصمیم‌ها.
+
 ## Repository map
 
 - `handbook/` — durable AI Practitioner Handbook

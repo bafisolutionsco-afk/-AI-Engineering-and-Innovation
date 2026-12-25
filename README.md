@@ -27,7 +27,11 @@ At least one substantial project must come from outside the learner's previous c
 
 ## Program
 
-The initial program is an 18-week foundation cycle (about 270 study hours at 15 hours/week). It is a launchpad, not a claim of senior-level mastery.
+## Current execution phase (January 2027)
+
+- English C1: 2 hours daily, Saturday–Thursday, 07:00–09:00; Friday off. Follow the dedicated `English-C1/` book-based plan.
+- AI learning: 1 hour daily, Saturday–Wednesday, 17:00–18:00. Start with CS50P as the first technical course; progress to SQL, then CS50 AI, and build an applied project. Do not start all courses at once.
+- The 18-week roadmap below remains the broader map for the AI Engineering, AI Technology, and AI Innovation pillars; it is not a second daily schedule.
 
 1. AI landscape, core concepts, Python environment and first experiment
 2. Python, software foundations, APIs, data and Git

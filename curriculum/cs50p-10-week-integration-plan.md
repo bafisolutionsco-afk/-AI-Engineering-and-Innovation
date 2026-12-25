@@ -2,11 +2,13 @@
 
 **Start target:** 2 January 2027  
 **Completion target:** 31 March 2027  
-**Study time:** integrated into the existing AI block, Saturday–Wednesday, 17:00–18:40 (100 minutes). Do not create a second overlapping calendar block.
+**Study time:** integrated into the daily AI block, Saturday–Wednesday, 17:00–18:00 (60 minutes). Do not create a second overlapping calendar block.
 
-## How to use the 100-minute AI session
-- 60–70 minutes: CS50P lecture/shorts as needed and hands-on problem-set work.
-- 30–40 minutes: connect the concept to the AI Engineering roadmap, review code, test edge cases, and document what was learned.
+## How to use the 60-minute AI session
+- 20–25 minutes: CS50P lecture/short explanation as needed.
+- 30–35 minutes: hands-on problem-set work or a small coding exercise.
+- 5 minutes: explain the concept in your own words and record one learning point.
+- If an assignment needs more time, carry it forward; do not extend the daily block automatically.
 - Watch the main lecture for each week. Shorts are optional support when a concept remains unclear.
 - Attempt every assignment independently. Use AI for explanations, debugging questions and review, not to produce or submit the learner's assessed work.
 

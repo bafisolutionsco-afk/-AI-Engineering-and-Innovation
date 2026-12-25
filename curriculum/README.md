@@ -1,14 +1,21 @@
 # Curriculum & Weekly Learning Packs
 
-The 18-week program develops technical engineering, research, and product skills in parallel.
+The broader 18-week roadmap develops AI Engineering, AI Technology, and AI Innovation in parallel. The active first technical course is CS50P; later courses are sequenced, not studied simultaneously.
 
 ## Main roadmap
 
 - [نقشه جامع ۱۸ هفته‌ای](roadmap-18-weeks.md) — اهداف، سه ستون موازی، برنامه هفتگی، خروجی‌ها، معیارهای عبور و استاندارد تحویل.
 
+## Current execution order
+
+1. [CS50P — برنامه ۱۰ هفته‌ای](cs50p-10-week-integration-plan.md) — شروع هدف ۲ ژانویه ۲۰۲۷؛ روزانه ۶۰ دقیقه در بازه ۱۷:۰۰ تا ۱۸:۰۰، شنبه تا چهارشنبه.
+2. پس از تثبیت Python: CS50 SQL.
+3. سپس CS50 AI.
+4. بعد از آن: پروژه کاربردی و اعتبارسنجی بازار. CS50 Web فقط در صورت نیاز پروژه.
+
 ## Language development
 
-- [مسیر تقویت زبان انگلیسی تا C1](english-c1-track.md) — شروع ۲ ژانویه ۲۰۲۷؛ تمرین صبحگاهی ۳۰ تا ۶۰ دقیقه در بازه ۰۷:۰۰ تا ۰۸:۰۰، با تمرکز بر Listening و Speaking.
+- مسیر مستقل زبان در پوشه [`English-C1/`](../English-C1/README.md) قرار دارد؛ برنامه ۲ ساعته با کتاب‌های موجود، شنبه تا پنج‌شنبه، ۰۷:۰۰ تا ۰۹:۰۰؛ جمعه استراحت.
 
 ## Weekly learning packs
 

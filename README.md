@@ -68,6 +68,10 @@ Prefer transferable concepts and open standards over dependence on one vendor. U
 
 - [AI Learning Strategy & Decisions](handbook/ai-learning-strategy-and-decisions.md) — چرایی مسیر، هویت تخصصی هدف، چهار لایه دانش، انتخاب بازار، افق ۳۰/۶۰/۹۰ روز و اصول بازبینی تصمیم‌ها.
 
+## Additional learning tracks
+
+- `English-C1/` — a dedicated C1 Advanced study track with a 26-week daily syllabus, unit allocation and assessment checklists. Its content is kept in a separate folder from the AI curriculum.
+
 ## Repository map
 
 - `handbook/` — durable AI Practitioner Handbook

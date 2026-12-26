@@ -141,6 +141,7 @@ Decision Intelligence و مسائل مالی/صنعتی، حوزه‌های کا
 - [نقشه جامع ۱۸ هفته‌ای](../curriculum/roadmap-18-weeks.md)
 - [فهرست برنامه آموزشی](../curriculum/README.md)
 - [راهنمای ماندگار AI Practitioner](README.md)
+- [مدل یادگیری و سواد فنی](ai-learning-operating-model.md)
 - [مخزن اصلی](../README.md)
 
 ---

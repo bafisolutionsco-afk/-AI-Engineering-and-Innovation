@@ -4,6 +4,8 @@ The broader 18-week roadmap develops AI Engineering, AI Technology, and AI Innov
 
 ## Main roadmap
 
+- [چک‌لیست پیشرفت و تسلط AI](ai-mastery-progress-checklist.md) — مراحل جزئی، معیار تیک‌زدن، شواهد یادگیری و Gateهای عبور؛ فقط تسلط اثبات‌شده تکمیل محسوب می‌شود.
+
 - [نقشه جامع ۱۸ هفته‌ای](roadmap-18-weeks.md) — اهداف، سه ستون موازی، برنامه هفتگی، خروجی‌ها، معیارهای عبور و استاندارد تحویل.
 
 ## Current execution order

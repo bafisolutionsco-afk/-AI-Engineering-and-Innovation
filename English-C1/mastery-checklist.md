@@ -1,0 +1,188 @@
+# English C1 — Mastery & Progress Checklist
+
+**Track:** English C1 Development  
+**Restart date:** Monday, 28 December 2026  
+**Study time:** 120 minutes/day, Saturday–Thursday, 07:00–09:00 (Asia/Tehran); Friday off.  
+**Purpose:** Track demonstrated ability, not pages read or exercises merely completed.
+
+## How to use this checklist
+
+- `[ ]` Not yet learned / not assessed.
+- `[~]` Currently learning or practising; independent performance is not yet reliable.
+- `[x]` Mastery demonstrated independently and transferred to a new context.
+- A skill is marked `[x]` only when the learner can:
+  1. explain the pattern or strategy in their own words;
+  2. use it accurately in a fresh example without copying a model;
+  3. recognise and correct a meaningful error;
+  4. use it again in spontaneous communication after a delay.
+- Reading an explanation, watching a video, completing a page, or repeating a corrected sentence is not sufficient by itself.
+- Several items may be mastered in one session; a prerequisite may be added when evidence shows it is needed. The checklist measures mastery; it does not force a rigid teaching order.
+
+## Current baseline — 27 December 2026
+
+This is a provisional working baseline, not a certified CEFR or IELTS score.
+
+- [x] Initial Speaking diagnostic: eight Unit 1 questions answered; transcript reviewed.
+- [x] Initial learning priorities recorded: spontaneous grammar, coherence, cohesion, natural expression.
+- [~] Pronunciation: learner self-rates as average; requires direct audio assessment.
+- [~] Fluency: learner self-rates as average; requires repeated live speaking samples.
+- [~] Vocabulary: appears comparatively strong in the written transcript; active precision still to be tested.
+- [~] Grammar accuracy in spontaneous speech.
+- [~] Coherence and cohesion in extended answers.
+- [ ] Reliable Listening baseline using unseen audio and scored comprehension.
+- [ ] Reading / Use of English baseline under timed conditions.
+- [ ] Writing baseline against a C1 task rubric.
+
+## 1. Grammar accuracy and sentence construction
+
+### Core sentence patterns
+- [~] `spend time + verb-ing`
+- [~] `spend time on + noun / noun phrase`
+- [~] `prefer + verb-ing / to-infinitive`
+- [ ] `prefer X to Y` and `would rather X than Y`
+- [ ] Verb patterns: gerund vs infinitive after common verbs
+- [ ] Verb + preposition patterns
+- [ ] Articles and determiners in spontaneous speech
+- [ ] Prepositions of time, place, cause and relationship
+- [ ] Countable / uncountable nouns and quantifiers
+- [ ] Subject–verb agreement and complex noun phrases
+- [ ] Word order, adverb position and emphasis
+
+### Tense, aspect and modality
+- [ ] Present simple vs present continuous
+- [ ] Past simple vs present perfect
+- [ ] Present perfect simple vs continuous
+- [ ] Past perfect and narrative sequencing
+- [ ] Future forms and degrees of certainty
+- [ ] Modal verbs for obligation, probability, criticism and deduction
+- [ ] Conditionals, mixed conditionals and hypothetical meaning
+- [ ] Passive voice and causative structures
+- [ ] Reported speech and reporting verbs
+- [ ] Complex clauses, relative clauses and reduced clauses
+- [ ] Hedging, stance and diplomatic language
+
+### Accuracy under pressure
+- [ ] Maintain grammatical control in a 60-second unprepared answer
+- [ ] Maintain grammatical control in a 2–3 minute explanation
+- [ ] Self-correct without repeatedly breaking fluency
+- [ ] Transfer corrected patterns to a new professional topic
+
+## 2. Coherence, cohesion and discourse management
+
+- [ ] Answer the exact question before expanding
+- [ ] Build a clear point → reason → example → implication sequence
+- [ ] Keep one central idea per paragraph / speaking segment
+- [ ] Use reference and substitution without ambiguity
+- [ ] Use linking expressions naturally, not mechanically
+- [ ] Signal contrast, concession, cause, consequence and qualification
+- [ ] Distinguish main claims from supporting detail
+- [ ] Summarise a complex argument accurately
+- [ ] Maintain a clear line of argument in a 2–3 minute response
+- [ ] Handle follow-up questions without losing the original thread
+- [ ] Structure an answer to an unexpected executive question
+- [ ] Identify and repair an answer that has drifted off-topic
+
+## 3. Vocabulary, collocations and natural expression
+
+- [ ] Learn vocabulary through meaning, register, grammar pattern and context
+- [ ] Use collocations accurately in original sentences
+- [ ] Retrieve collocations spontaneously without looking at notes
+- [ ] Distinguish near-synonyms by nuance and register
+- [ ] Paraphrase when the exact word is unavailable
+- [ ] Use precise language without unnecessary complexity
+- [ ] Avoid direct Persian-to-English translation where it sounds unnatural
+- [ ] Use idiomatic but professional phrasing appropriately
+- [ ] Express uncertainty, probability and limitation precisely
+- [ ] Use business, finance, strategy and technology vocabulary actively
+- [ ] Maintain a personal active vocabulary bank with spaced retrieval
+
+## 4. Speaking and interaction
+
+- [ ] Give a concise and relevant direct answer
+- [ ] Extend answers with reasons, examples and implications
+- [ ] Speak for 60–90 seconds on a familiar topic without a script
+- [ ] Speak for 2–3 minutes on a professional topic with clear structure
+- [ ] Respond to unprepared follow-up questions
+- [ ] Ask clarifying and probing questions
+- [ ] Agree, disagree and challenge assumptions diplomatically
+- [ ] Interrupt, enter and return to a discussion appropriately
+- [ ] Explain complex financial/business concepts in plain English
+- [ ] Present and defend a recommendation
+- [ ] Negotiate, qualify a position and respond to objections
+- [ ] Chair or guide a professional meeting
+- [ ] Complete a full C1-style speaking practice and review all criteria
+
+## 5. Listening
+
+- [ ] Identify the main message on first listening
+- [ ] Capture key details, figures, names and comparisons
+- [ ] Recognise speaker attitude, intention and implied meaning
+- [ ] Follow connected speech and reduced forms
+- [ ] Distinguish similar-sounding words in context
+- [ ] Follow extended explanations with multiple speakers
+- [ ] Take concise notes without losing the next point
+- [ ] Identify why information was missed: vocabulary, speed, connected speech, inference or attention
+- [ ] Re-listen selectively and explain the missed segment
+- [ ] Complete timed C1 listening tasks with stable accuracy
+
+## 6. Reading and Use of English
+
+- [ ] Identify main claim, purpose and paragraph function
+- [ ] Locate evidence efficiently without translating line by line
+- [ ] Infer meaning from context
+- [ ] Recognise tone, attitude and implication
+- [ ] Follow reference, substitution and cohesion across a text
+- [ ] Distinguish distractors and near-equivalent options
+- [ ] Complete key word transformations accurately
+- [ ] Complete word formation tasks
+- [ ] Complete open cloze and multiple-choice cloze tasks
+- [ ] Manage time across a full reading / Use of English paper
+- [ ] Explain why the correct answer fits and why distractors do not
+
+## 7. Writing
+
+- [ ] Identify task purpose, audience and register
+- [ ] Plan before writing
+- [ ] Produce a coherent introduction and conclusion
+- [ ] Develop paragraphs with clear topic sentences and support
+- [ ] Use cohesive devices naturally
+- [ ] Maintain grammatical accuracy in extended writing
+- [ ] Use a sufficiently broad and precise lexical range
+- [ ] Edit for clarity, concision, register and accuracy
+- [ ] Complete C1 Advanced essay tasks (220–260 words)
+- [ ] Complete report, proposal, review and email/letter tasks as required
+- [ ] Evaluate writing against Content, Communicative Achievement, Organisation and Language
+
+## 8. C1 exam readiness and transfer
+
+- [ ] Understand the format and timing of all exam papers
+- [ ] Complete a timed task in each skill
+- [ ] Complete a timed Reading and Use of English paper
+- [ ] Complete a timed Writing paper
+- [ ] Complete a timed Listening paper
+- [ ] Complete a full Speaking mock with an assessor / partner
+- [ ] Complete a full mock under exam conditions
+- [ ] Analyse errors by cause, not only by question number
+- [ ] Demonstrate stable performance across more than one mock
+- [ ] Confirm readiness before booking an exam
+
+## Evidence log
+
+| Date | Skill / item | Evidence | Status | Next review |
+|---|---|---|---|---|
+| 27 Dec 2026 | Speaking diagnostic | Eight spontaneous answers; transcript reviewed | Baseline only | Reassess after focused practice |
+| 27 Dec 2026 | Spend time / Prefer | Explanation and initial controlled examples; independent transfer incomplete | [~] | 28 Dec 2026 |
+
+## Progress dashboard
+
+Do not calculate a mastery percentage until items have been assessed. Only `[x]` items count as mastered. Baseline observations and `[~]` items do not count as completed mastery.
+
+- Grammar: 0 fully mastered items recorded; 3 currently practising.
+- Coherence & Cohesion: baseline recorded; mastery not yet demonstrated.
+- Vocabulary & Collocations: baseline recorded; active-use evidence pending.
+- Speaking: baseline collected; proficiency reassessment pending.
+- Listening: baseline pending.
+- Reading / Use of English: baseline pending.
+- Writing: baseline pending.
+
+**Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.

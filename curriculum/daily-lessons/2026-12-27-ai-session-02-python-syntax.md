@@ -160,3 +160,34 @@ No new checklist item is marked complete just because this note has been read. E
 
 ## Carry-forward
 If any symbol or line remains unclear, continue this lesson rather than adding a new concept. Understanding the structure is more important than finishing the page.
+
+
+## Session 02 — actual learning record (27 Dec 2026)
+
+### Concepts practised
+- Read a dictionary as a variable holding key–value pairs.
+- Distinguished dictionary keys (for example, "purchase") from their values (for example, 500).
+- Retrieved values using `customer["purchase"]`, `customer["payment"]`, and `customer["name"]`.
+- Distinguished numeric values such as `500` from text such as `"500"`.
+- Used dictionary values as arguments to a function instead of hard-coding the numbers again.
+- Traced the flow: dictionary lookup → function arguments → calculation → returned value → assignment to `result` → display with `print`.
+- Identified a missing comma between dictionary entries and a key-name mismatch.
+- Practised case sensitivity: `"purchase"` and `"Purchase"` are different keys; the latter raises `KeyError` when only the lowercase key exists.
+- Revisited the distinction between `print` (display) and `return` (send a value back to the caller).
+
+### Evidence-based status after the session
+- Dictionary key/value and lookup: **in progress**. The learner explained the roles and retrieved known keys correctly; a fresh independent dictionary task and an edit/debug task are still needed.
+- Function + dictionary data flow: **in progress**. The learner correctly explained that stored values are retrieved and passed as arguments; independent construction is still pending.
+- `print` vs `return`: **in progress / needs reinforcement**. The learner understood that `print` displays a value and that `return` supplies the function result, but initially confused the returned variable name and has not yet completed the final independent output-tracing task.
+- Case sensitivity: **introduced and correctly identified** in the guided example; independent transfer remains to be tested.
+- Syntax debugging: **partial evidence**. The learner's code contained a missing comma and inconsistent key spelling; we diagnosed and corrected them together, so independent debugging is not yet demonstrated.
+
+### Next-session retrieval (5–8 minutes)
+Without opening this note:
+1. Explain the difference between a dictionary key and its value.
+2. Write the expression that retrieves a customer's payment.
+3. Explain the data flow from `customer["purchase"]` into a function call.
+4. Predict what a function call assigns to a variable when the function uses `print` but has no `return`.
+5. Explain why `customer["Purchase"]` differs from `customer["purchase"]`.
+
+Do not mark these skills complete until the learner can explain, apply in a new example, and inspect/correct an error independently.

@@ -42,6 +42,10 @@ Only the first and final Objective Advanced unit titles have been verified from 
 ## Writing standard
 For C1 Advanced writing practice, use the task type and word limit specified in the relevant official practice task. When using the standard Writing Part 1/Part 2 task format, practise the expected 220–260-word response. Evaluate content, communicative achievement, organisation and language; do not score by grammar alone.
 
+## Guided lesson notes
+
+- [27 Dec 2026 — Speaking diagnostic and foundation (Spend time / Prefer)](learning-notes/2026-12-27-speaking-diagnostic-and-foundation.md)
+
 ## Error Log categories
 - Grammar / syntax
 - Vocabulary and collocation

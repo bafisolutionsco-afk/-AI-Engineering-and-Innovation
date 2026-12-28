@@ -13,6 +13,7 @@ This is not a prompt-engineering course and not a certificate project. Evidence 
 **[نقشه کلان یادگیری، توانمندی و آینده حرفه‌ای](MASTER-ROADMAP.md)** — داشبورد اصلی برای مشاهده و پیگیری مسیرهای AI، زبان انگلیسی، آینده شغلی، پروژه‌ها و اصول طراحی برنامه. این سند مرجع کلان است؛ جزئیات هر مسیر در پوشه مستقل نگهداری می‌شود.
 
 - [AI Career & Professional Direction](career/AI-career-direction.md) — جهت‌گیری شغلی AI، خانواده نقش‌ها، شایستگی‌ها و پورتفولیو.
+- [Career & Executive Opportunity Tracker](career/executive-opportunity-tracker.md) — پیگیری مؤسسات جذب مدیران، شبکه‌ها، اطلاعات تماس و فرصت‌های همکاری مدیریتی.
 - [AI Curriculum](curriculum/README.md) — برنامه یادگیری و اجرای فنی AI.
 - [English C1](English-C1/README.md) — مسیر مستقل زبان.
 - [AI Mastery Checklist](curriculum/ai-mastery-progress-checklist.md) — معیارهای ثبت تسلط.

@@ -33,3 +33,30 @@
 - Biggest mistake or misconception:
 - Revisit next week:
 - Confidence (1–5) and evidence:
+
+
+## Weekly variance & pacing
+- Planned AI study hours:
+- Actual AI study hours:
+- Planned sessions / completed sessions:
+- Planned outcomes:
+- Verified outcomes:
+- Independent exercises passed / attempted:
+- Debugging errors found and corrected:
+- Build artifact:
+- Explore evidence:
+- Create / product evidence:
+- Items carried forward and why:
+- Variance status: Green / Yellow / Red
+- Learning pace assessment (with evidence):
+- Time-availability changes (separate from learning pace):
+- Forecast for remaining weeks:
+- Decision for next week: Continue / Targeted review / Split the unit
+
+### Mastery gates
+- Explain:
+- Recognize:
+- Guided practice:
+- Independent practice:
+- Debug & transfer:
+- Verified evidence link:

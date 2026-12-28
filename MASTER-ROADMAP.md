@@ -252,6 +252,7 @@
 | English C1 | [English-C1](English-C1/README.md) | مسیر مستقل |
 | English — چک‌لیست | [English Mastery Checklist](English-C1/mastery-checklist.md) | ارزیابی مهارت‌ها |
 | آینده شغلی AI | [AI Career Direction](career/AI-career-direction.md) | چارچوب اولیه؛ نیازمند پژوهش بازار دوره‌ای |
+| فرصت‌های شغلی و همکاری مدیریتی | [Executive Opportunity Tracker](career/executive-opportunity-tracker.md) | پیگیری مؤسسات جذب مدیران، شبکه‌ها، تماس‌ها و فرصت‌ها |
 | پروژه و پورتفولیو | [Projects](projects/) | به‌تدریج ساخته می‌شود |
 | فرصت و نوآوری | [Product Lab](product-lab/) | به‌تدریج توسعه می‌یابد |
 

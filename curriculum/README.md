@@ -5,8 +5,8 @@ The broader 18-week roadmap develops AI Engineering, AI Technology, and AI Innov
 ## Main roadmap
 
 - [چک‌لیست پیشرفت و تسلط AI](ai-mastery-progress-checklist.md) — مراحل جزئی، معیار تیک‌زدن، شواهد یادگیری و Gateهای عبور؛ فقط تسلط اثبات‌شده تکمیل محسوب می‌شود.
-
 - [نقشه جامع ۱۸ هفته‌ای](roadmap-18-weeks.md) — اهداف، سه ستون موازی، برنامه هفتگی، خروجی‌ها، معیارهای عبور و استاندارد تحویل.
+- [پایش هفتگی، سرعت یادگیری و واریانس](weekly-pacing-and-variance.md) — مقایسه برنامه و واقعیت، سنجش سرعت با شواهد، پیش‌بینی بازه ۱۸ تا ۲۴ هفته و کنترل کمال‌گرایی.
 
 ## Current execution order
 
@@ -17,7 +17,7 @@ The broader 18-week roadmap develops AI Engineering, AI Technology, and AI Innov
 
 ## Language development
 
-- مسیر مستقل زبان در پوشه [`English-C1/`](../English-C1/README.md) قرار دارد؛ برنامه ۲ ساعته با کتاب‌های موجود، شنبه تا پنج‌شنبه، ۰۷:۰۰ تا ۰۹:۰۰؛ جمعه استراحت.
+- مسیر مستقل زبان در پوشه [English-C1](../English-C1/README.md) قرار دارد؛ برنامه ۲ ساعته با کتاب‌های موجود، شنبه تا پنج‌شنبه، ۰۷:۰۰ تا ۰۹:۰۰؛ جمعه استراحت.
 
 ## Weekly learning packs
 
@@ -45,4 +45,4 @@ At the end of each week, record:
 4. What failed, and what was learned?
 5. What should be revisited next week?
 
-See [weekly review template](../templates/weekly-review.md).
+See [weekly review template](../templates/weekly-review.md) and [weekly pacing & variance tracker](weekly-pacing-and-variance.md).

@@ -166,23 +166,39 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 - [ ] Demonstrate stable performance across more than one mock
 - [ ] Confirm readiness before booking an exam
 
+
+## 29 Dec 2026 — Remaining independent review (planned by learner)
+
+The learner reported completing approximately 120 minutes of guided English work today. The following optional independent review is planned before ending English study for the day; it is **not yet recorded as completed**:
+
+- [ ] Review selected material from previous English notes. Keep this light and selective; do not restart already completed lessons.
+- [ ] Spend approximately 30 minutes reviewing tense forms (Tenses). Focus on recalling when and why each form is used, not rereading explanations passively.
+- [ ] Stop English study after this review and take a break. The learner plans to use the remaining study time for the separate AI-learning track.
+
+**Tracking rule:** Do not mark any tense item as mastered merely because it was reviewed. Update the tense checklist only if the learner demonstrates accurate use in fresh examples and later spontaneous production. Today's total English time may therefore exceed the original 120-minute guided session if the planned review is completed.
+
 ## Evidence log
 
 | Date | Skill / item | Evidence | Status | Next review |
 |---|---|---|---|---|
 | 27 Dec 2026 | Speaking diagnostic | Eight spontaneous answers; transcript reviewed | Baseline only | Reassess after focused practice |
-| 27 Dec 2026 | Spend time / Prefer | Explanation and initial controlled examples; independent transfer incomplete | [~] | 28 Dec 2026 |\n| 29 Dec 2026 | Contrastive while / some ... while others ... | Correct independent transfer to personal and management contexts | [~] | Reassess after a delay |\n| 29 Dec 2026 | Active vocabulary retrieval | Familiar expressions recognised by learner but not consistently retrieved during free production | [~] | Next speaking session |\n| 29 Dec 2026 | Extended spontaneous speaking | Unprepared management answer with viewpoint, reasons and self-repair | [~] | Repeat with audio and timed follow-up |
+| 27 Dec 2026 | Spend time / Prefer | Explanation and initial controlled examples; independent transfer incomplete | [~] | 28 Dec 2026 |
+| 29 Dec 2026 | Contrastive while / some ... while others ... | Correct independent transfer to personal and management contexts | [~] | Reassess after a delay |
+| 29 Dec 2026 | Active vocabulary retrieval | Familiar expressions recognised by learner but not consistently retrieved during free production | [~] | Next speaking session |
+| 29 Dec 2026 | Extended spontaneous speaking | Unprepared management answer with viewpoint, reasons and self-repair | [~] | Repeat with audio and timed follow-up |
 
 ## Progress dashboard
 
 Do not calculate a mastery percentage until items have been assessed. Only `[x]` items count as mastered. Baseline observations and `[~]` items do not count as completed mastery.
 
-- Grammar: 0 fully mastered items recorded; 3 currently practising.
-- Coherence & Cohesion: baseline recorded; mastery not yet demonstrated.
-- Vocabulary & Collocations: baseline recorded; active-use evidence pending.
-- Speaking: baseline collected; proficiency reassessment pending.
+- Grammar: 0 fully mastered items recorded; 3 core patterns currently practising; tense review planned for 29 Dec, completion pending.
+- Coherence & Cohesion: baseline recorded; contrastive while transferred successfully in controlled examples; extended discourse mastery not yet demonstrated.
+- Vocabulary & Collocations: active retrieval and collocation use currently practising; spontaneous retrieval remains a priority.
+- Speaking: baseline plus extended unprepared sample collected; retrieval and spontaneous accuracy reassessment pending.
 - Listening: baseline pending.
 - Reading / Use of English: baseline pending.
 - Writing: baseline pending.
 
-- **29 Dec 2026 time-use note:** learner reported approximately 120 minutes. Learning evidence was produced, but too many micro-turns and repeated confirmations reduced efficiency. Future sessions will use explicit stopping criteria and record time by activity. Do not equate this with only 10–15 minutes of learning; exact high-value minutes cannot be reconstructed reliably.\n\n**Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.
+- **29 Dec 2026 time-use note:** learner reported approximately 120 minutes. Learning evidence was produced, but too many micro-turns and repeated confirmations reduced efficiency. Future sessions will use explicit stopping criteria and record time by activity. Do not equate this with only 10–15 minutes of learning; exact high-value minutes cannot be reconstructed reliably.
+
+**Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.

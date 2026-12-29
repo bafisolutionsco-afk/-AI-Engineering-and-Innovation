@@ -65,7 +65,7 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 - [ ] Maintain grammatical control in a 60-second unprepared answer
 - [ ] Maintain grammatical control in a 2–3 minute explanation
 - [ ] Self-correct without repeatedly breaking fluency
-- [ ] Transfer corrected patterns to a new professional topic
+- [~] Transfer corrected patterns to a new professional topic — successful use of while and some ... while others ... in the 29 Dec management comparison; delayed retrieval remains to be tested.
 
 ## 2. Coherence, cohesion and discourse management
 
@@ -73,7 +73,7 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 - [ ] Build a clear point → reason → example → implication sequence
 - [ ] Keep one central idea per paragraph / speaking segment
 - [ ] Use reference and substitution without ambiguity
-- [ ] Use linking expressions naturally, not mechanically
+- [~] Use linking expressions naturally, not mechanically — successful contrastive use of while in controlled transfer on 29 Dec; spontaneous extended use needs more evidence.
 - [ ] Signal contrast, concession, cause, consequence and qualification
 - [ ] Distinguish main claims from supporting detail
 - [ ] Summarise a complex argument accurately
@@ -85,8 +85,8 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 ## 3. Vocabulary, collocations and natural expression
 
 - [ ] Learn vocabulary through meaning, register, grammar pattern and context
-- [ ] Use collocations accurately in original sentences
-- [ ] Retrieve collocations spontaneously without looking at notes
+- [~] Use collocations accurately in original sentences — focus on results and pay more attention to processes used successfully with guided activation on 29 Dec.
+- [~] Retrieve collocations spontaneously without looking at notes — familiar expressions were not consistently retrieved during the 29 Dec free answer; priority for targeted practice.
 - [ ] Distinguish near-synonyms by nuance and register
 - [ ] Paraphrase when the exact word is unavailable
 - [ ] Use precise language without unnecessary complexity
@@ -94,13 +94,13 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 - [ ] Use idiomatic but professional phrasing appropriately
 - [ ] Express uncertainty, probability and limitation precisely
 - [ ] Use business, finance, strategy and technology vocabulary actively
-- [ ] Maintain a personal active vocabulary bank with spaced retrieval
+- [~] Maintain a personal active vocabulary bank with spaced retrieval — retrieval gap identified as a working hypothesis on 29 Dec; build and test a small high-value bank.
 
 ## 4. Speaking and interaction
 
 - [ ] Give a concise and relevant direct answer
-- [ ] Extend answers with reasons, examples and implications
-- [ ] Speak for 60–90 seconds on a familiar topic without a script
+- [~] Extend answers with reasons, examples and implications — extended answer with a professional viewpoint produced on 29 Dec; sequencing and example development need further work.
+- [~] Speak for 60–90 seconds on a familiar topic without a script — extended unprepared response produced on 29 Dec; reassess with audio and clearer timing.
 - [ ] Speak for 2–3 minutes on a professional topic with clear structure
 - [ ] Respond to unprepared follow-up questions
 - [ ] Ask clarifying and probing questions
@@ -171,7 +171,7 @@ This is a provisional working baseline, not a certified CEFR or IELTS score.
 | Date | Skill / item | Evidence | Status | Next review |
 |---|---|---|---|---|
 | 27 Dec 2026 | Speaking diagnostic | Eight spontaneous answers; transcript reviewed | Baseline only | Reassess after focused practice |
-| 27 Dec 2026 | Spend time / Prefer | Explanation and initial controlled examples; independent transfer incomplete | [~] | 28 Dec 2026 |
+| 27 Dec 2026 | Spend time / Prefer | Explanation and initial controlled examples; independent transfer incomplete | [~] | 28 Dec 2026 |\n| 29 Dec 2026 | Contrastive while / some ... while others ... | Correct independent transfer to personal and management contexts | [~] | Reassess after a delay |\n| 29 Dec 2026 | Active vocabulary retrieval | Familiar expressions recognised by learner but not consistently retrieved during free production | [~] | Next speaking session |\n| 29 Dec 2026 | Extended spontaneous speaking | Unprepared management answer with viewpoint, reasons and self-repair | [~] | Repeat with audio and timed follow-up |
 
 ## Progress dashboard
 
@@ -185,4 +185,4 @@ Do not calculate a mastery percentage until items have been assessed. Only `[x]`
 - Reading / Use of English: baseline pending.
 - Writing: baseline pending.
 
-**Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.
+- **29 Dec 2026 time-use note:** learner reported approximately 120 minutes. Learning evidence was produced, but too many micro-turns and repeated confirmations reduced efficiency. Future sessions will use explicit stopping criteria and record time by activity. Do not equate this with only 10–15 minutes of learning; exact high-value minutes cannot be reconstructed reliably.\n\n**Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.

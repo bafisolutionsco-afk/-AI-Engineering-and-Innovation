@@ -43,7 +43,7 @@ The session includes retrieval, textbook progression, grammar, collocations, spe
 
 - [C1 Mastery & Progress Checklist](mastery-checklist.md) — the authoritative record of skills learned, in progress and mastered.
 - [Week 01 Restart Plan](weekly-plans/week-01-restart-2026-12-28-to-2027-01-02.md)
-- [Formal Session 01 — 28 Dec 2026](daily-lessons/2026-12-28-session-01.md)
+- [Formal Session 01 — 28 Dec 2026](daily-lessons/2026-12-28-session-01.md)\n- [Speaking Session — Retrieval & Time Review — 29 Dec 2026](daily-lessons/2026-12-29-speaking-retrieval-and-time-review.md)
 - [Speaking Diagnostic & Foundation — 27 Dec 2026](learning-notes/2026-12-27-speaking-diagnostic-and-foundation.md)
 
 The earlier 27 December Speaking session remains a diagnostic record; it is not counted as the first formal lesson.

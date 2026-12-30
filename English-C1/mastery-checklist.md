@@ -202,3 +202,63 @@ Do not calculate a mastery percentage until items have been assessed. Only `[x]`
 - **29 Dec 2026 time-use note:** learner reported approximately 120 minutes. Learning evidence was produced, but too many micro-turns and repeated confirmations reduced efficiency. Future sessions will use explicit stopping criteria and record time by activity. Do not equate this with only 10–15 minutes of learning; exact high-value minutes cannot be reconstructed reliably.
 
 **Rule:** Update this file after every session. Add newly discovered prerequisites and evidence; never tick a skill merely to make progress look faster.
+
+
+## 30 Dec 2026 — Speaking: decision-making, responsibility and independent work
+
+**Reported practice time:** approximately 90 minutes.  
+**Focus:** active retrieval, sentence construction, collocations, contrast and consequence structures, and moving from isolated sentences to connected speech.
+
+### Evidence and patterns practised
+- `prefer to + verb`: “I prefer to make decisions myself.”
+- `take responsibility for + noun / verb-ing`: “take responsibility for managing a business”; “take responsibility for making difficult decisions.”
+- `rather than`: used to contrast taking responsibility with doing repetitive tasks. The learner initially produced a full finite clause after rather than; the more controlled parallel form is `...rather than waiting / doing...`.
+- `depend on`: “I don't like depending on other people...”
+- `seek / get approval`: more natural expressions for needing other people's approval of decisions.
+- `even if`: independently used in “I prefer to make decisions myself, even if I ...”
+- `although`: practised for concession; the learner's attempt required support to produce a complete clause.
+- `lead to + noun / verb-ing`: “lead to increased self-confidence”; learner omitted `to` in the first attempt.
+- `not only ... but also ...`: learner improved subject–verb agreement and parallel structure after feedback.
+- `make decisions`, `make difficult decisions`, `independent decision-making`, `increased self-confidence`, `become more responsible`, `repetitive tasks`.
+
+### Key corrections
+| Learner attempt | Target form | Note |
+|---|---|---|
+| I prefer take responsibility | I prefer to take responsibility | Prefer + to-infinitive |
+| take responsibility to make hard decisions | take responsibility for making difficult decisions | Responsibility for + noun / gerund |
+| rather than I do repetitive task | rather than doing repetitive tasks | Keep the compared forms parallel |
+| I don't like depends on other people | I don't like depending on other people | Like + gerund in this meaning |
+| for accept of each decision | to get / seek approval for every decision | Natural verb and preposition pattern |
+| independence make decision | independent decision-making | Use the adjective + compound noun |
+| even if I take difficult decisions | even if I have to make difficult decisions | Natural collocation and modal meaning |
+| leads increased self-confidence | leads to increased self-confidence | Lead to |
+| but also helping | but also helps | Parallel verb structure |
+| take a great responsibilities | become more responsible / take on greater responsibilities | Distinguish the adjective from the noun phrase |
+
+### Diagnostic observations
+- The learner recalled and reused `prefer to`, `rather than`, `depend on`, `even if`, `although`, `lead to`, and `not only ... but also ...` across several attempts.
+- The learner independently produced a sentence with `prefer to make decisions myself, even if...`, showing promising retrieval of the preference and concession patterns.
+- Subject–verb agreement and parallel structure improved after explicit feedback, but were not yet consistently accurate without support.
+- Collocation and word-form accuracy remain important: `make decisions`, `take responsibility for`, `lead to`, `become more responsible`.
+- The learner moved beyond the original short prompts and attempted a longer personal paragraph. This showed willingness to extend ideas, but sentence planning, grammatical control and natural phrasing became less stable as the answer grew.
+- This is text-based evidence only; pronunciation, intonation and real-time fluency cannot be assessed from the transcript.
+
+### Mastery decisions
+- `prefer to`: [~] — used independently in a sentence; needs delayed retrieval and transfer to a fresh topic.
+- `take responsibility for`: [~] — used after modelling; preposition and gerund pattern need independent retrieval.
+- `rather than` parallel structure: [~] — required correction; reassess without a prompt.
+- `depend on + gerund`: [~] — corrected with support; not yet independently demonstrated.
+- `even if`: [~] — promising independent use; reassess after a delay.
+- `although`: [~] — not yet independently demonstrated accurately in this session.
+- `lead to`: [~] — required correction of the missing preposition.
+- `not only ... but also ...`: [~] — improved with feedback; verb agreement and parallelism need delayed independent use.
+
+### Next session
+1. Begin with a very brief retrieval check (3–5 minutes); do not reteach all of today's material.
+2. Ask the learner to produce one fresh sentence each with `prefer to`, `take responsibility for`, and `rather than`.
+3. Move to a new topic and test transfer, not repetition of the same business examples.
+4. Give one uninterrupted 60–90 second speaking prompt; collect the full answer before correcting.
+5. Focus feedback on the highest-impact two or three issues, then stop drilling once independent use is demonstrated.
+6. Continue building connected speech and spontaneous production; avoid spending the whole session on one grammar pattern.
+
+**Session duration recorded:** 90 minutes. Do not mark the patterns as mastered based on guided practice alone.
